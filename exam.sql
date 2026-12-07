@@ -94,3 +94,33 @@ SELECT * FROM cust;
 SELECT * FROM movie;
 
 SELECT * FROM invoice;
+
+UPDATE cust
+SET phone_no=466389
+WHERE fname='Pramada';
+
+UPDATE invoice
+SET issue_date='1993-04-24'
+WHERE cust_id='a01';
+
+UPDATE movie
+SET price=250.00
+WHERE title="Gone with the Wind";
+
+UPDATE invoice
+SET return_date='1993-08-16'
+WHERE INV_ID='i08';
+
+UPDATE cust
+SET area='vs'
+WHERE cust_id='a05';
+
+SELECT CONCAT_WS(' ',fname,lname) AS name FROM cust;
+
+SELECT * FROM cust;
+
+select fname, area from cust;
+
+select DISTINCT mv_type from movie ORDER BY mv_type ASC;
+
+SELECT inv_id, cust_id, mv_no FROM invoice;
