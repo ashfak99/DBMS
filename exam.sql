@@ -124,3 +124,13 @@ select fname, area from cust;
 select DISTINCT mv_type from movie ORDER BY mv_type ASC;
 
 SELECT inv_id, cust_id, mv_no FROM invoice;
+
+SELECT CONCAT_WS(' ',fname,lname) FROM cust
+WHERE LOWER(fname) REGEXP '^.[a]';
+
+SELECT CONCAT_WS(' ',fname,lname)
+FROM cust
+WHERE LOWER(lname) REGEXP '^[sj]';
+
+SELECT fname,area FROM cust
+WHERE LOWER(area) REGEXP '^.[a]';
